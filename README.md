@@ -1,6 +1,6 @@
 ### Hi, I'm Pachi ˙ᵕ˙
 
-A full-stack developer who likes tinkering with developer tools, graphics, and AI coding agents.
+I’m a full-stack developer who likes making everyday tools, from a native Windows image viewer to a browser extension that lets me paste images as files. I also tinker with AI coding agents and occasionally wire up an ESP32 to control a lamp.
 
 #### Tech Stack
 
